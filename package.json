@@ -1,0 +1,22 @@
+{
+  "name": "cristiano-se-web-tests",
+  "version": "1.0.0",
+  "description": "automação de testes do frontend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlapatara49-prog/cristiano-se-web-tests.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/carlapatara49-prog/cristiano-se-web-tests/issues"
+  },
+  "homepage": "https://github.com/carlapatara49-prog/cristiano-se-web-tests#readme",
+  "devDependencies": {
+    "cypress": "^16.4.0"
+  }
+}
